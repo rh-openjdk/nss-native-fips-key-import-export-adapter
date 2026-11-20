@@ -38,7 +38,7 @@ CLANG_FORMAT_IGNORED_FILES = $(SRC_DIR)/nss_lowkey_imported.c                  \
 #   sensitive_attributes.h <- this file is wrongly formatted
 
 # Terminal colors and formatting
-COL_SEP = $(shell printf "\x1E")
+COL_SEP = $(shell printf "\036")
 ifneq ($(MAKE_TERMOUT),)
   TXT_BOLD   := $(shell tput bold)
   TXT_CYAN   := $(shell tput setaf 6)
