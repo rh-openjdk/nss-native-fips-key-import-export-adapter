@@ -16,10 +16,11 @@ In order to use this library with OpenJDK, the _SunPKCS11_ security provider
 must be initialized with the following configuration (e.g. `nss.cfg`):
 
 ```
-name = NSS-FIPS
+name = FIPS
 library = /path/to/libnssadapter.so
 slot = 3
-nssUseSecmode = false
+nssUseSecmod = false
+attributes(*,CKO_SECRET_KEY,*)={ CKA_SIGN=true CKA_ENCRYPT=true }
 ```
 
 ## Makefile
